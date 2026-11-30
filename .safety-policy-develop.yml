@@ -28,8 +28,32 @@ security:
     #     reason: {text}    # optional: Reason for ignoring it. Will be reported in the Safety reports
     #     expires: {date}   # optional: Date when this ignore will expire
     ignore-vulnerabilities:
-        SFTY-20260902-58666:
-            reason: Affected is nltk<=3.10.3 - No fix yet as of 2026-10-20.
+        SFTY-20261023-16869:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-18367:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261023-24590:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-13394:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-91319:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-81101:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261017-72390:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-11422:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-34461:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261017-54654:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261017-57659:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261020-25530:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
+        SFTY-20261023-10299:
+            reason: Fixed filelock version 4.3.2 cannot be used because safety 3.8.1 requires filelock<4.0
 
     # Continue with exit code 0 when vulnerabilities are found.
     continue-on-vulnerability-error: False
